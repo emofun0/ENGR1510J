@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6"/>
+	<Project>
+		<Option title="p3"/>
+		<Option makefile_is_custom="1"/>
+		<Option compiler="gcc"/>
+		<Option virtualFolders="CMake Files\;"/>
+		<Build>
+			<Target title="all">
+				<Option working_dir="C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/cmake-build-debug"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="C:/mingw/mingw32/bin/mingw32-make.exe -f &quot;C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/cmake-build-debug/Makefile&quot;  VERBOSE=1 all"/>
+					<CompileFile command="C:/mingw/mingw32/bin/mingw32-make.exe -f &quot;C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="C:/mingw/mingw32/bin/mingw32-make.exe -f &quot;C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="C:/mingw/mingw32/bin/mingw32-make.exe -f &quot;C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="p3_part2">
+				<Option output="C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/cmake-build-debug/p3_part2.exe" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/cmake-build-debug"/>
+				<Option object_output="./"/>
+				<Option type="1"/>
+				<Option compiler="gcc"/>
+				<Compiler>
+					<Add directory="C:/msys64/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../include/c++/10.3.0"/>
+					<Add directory="C:/msys64/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../include/c++/10.3.0/x86_64-w64-mingw32"/>
+					<Add directory="C:/msys64/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../include/c++/10.3.0/backward"/>
+					<Add directory="C:/msys64/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/include"/>
+					<Add directory="C:/msys64/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../include"/>
+					<Add directory="C:/msys64/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/include-fixed"/>
+					<Add directory="C:/msys64/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/include"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="C:/mingw/mingw32/bin/mingw32-make.exe -f &quot;C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/cmake-build-debug/Makefile&quot;  VERBOSE=1 p3_part2"/>
+					<CompileFile command="C:/mingw/mingw32/bin/mingw32-make.exe -f &quot;C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="C:/mingw/mingw32/bin/mingw32-make.exe -f &quot;C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="C:/mingw/mingw32/bin/mingw32-make.exe -f &quot;C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="p3_part2/fast">
+				<Option output="C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/cmake-build-debug/p3_part2.exe" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/cmake-build-debug"/>
+				<Option object_output="./"/>
+				<Option type="1"/>
+				<Option compiler="gcc"/>
+				<Compiler>
+					<Add directory="C:/msys64/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../include/c++/10.3.0"/>
+					<Add directory="C:/msys64/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../include/c++/10.3.0/x86_64-w64-mingw32"/>
+					<Add directory="C:/msys64/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../include/c++/10.3.0/backward"/>
+					<Add directory="C:/msys64/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/include"/>
+					<Add directory="C:/msys64/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../include"/>
+					<Add directory="C:/msys64/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/include-fixed"/>
+					<Add directory="C:/msys64/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/include"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="C:/mingw/mingw32/bin/mingw32-make.exe -f &quot;C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/cmake-build-debug/Makefile&quot;  VERBOSE=1 p3_part2/fast"/>
+					<CompileFile command="C:/mingw/mingw32/bin/mingw32-make.exe -f &quot;C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="C:/mingw/mingw32/bin/mingw32-make.exe -f &quot;C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="C:/mingw/mingw32/bin/mingw32-make.exe -f &quot;C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="edit_cache">
+				<Option working_dir="C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/cmake-build-debug"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="C:/mingw/mingw32/bin/mingw32-make.exe -f &quot;C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/cmake-build-debug/Makefile&quot;  VERBOSE=1 edit_cache"/>
+					<CompileFile command="C:/mingw/mingw32/bin/mingw32-make.exe -f &quot;C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="C:/mingw/mingw32/bin/mingw32-make.exe -f &quot;C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="C:/mingw/mingw32/bin/mingw32-make.exe -f &quot;C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="rebuild_cache">
+				<Option working_dir="C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/cmake-build-debug"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="C:/mingw/mingw32/bin/mingw32-make.exe -f &quot;C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/cmake-build-debug/Makefile&quot;  VERBOSE=1 rebuild_cache"/>
+					<CompileFile command="C:/mingw/mingw32/bin/mingw32-make.exe -f &quot;C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="C:/mingw/mingw32/bin/mingw32-make.exe -f &quot;C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="C:/mingw/mingw32/bin/mingw32-make.exe -f &quot;C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+		</Build>
+		<Unit filename="C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/VecPoint.cpp">
+			<Option target="p3_part2"/>
+		</Unit>
+		<Unit filename="C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/figure.cpp">
+			<Option target="p3_part2"/>
+		</Unit>
+		<Unit filename="C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/ipa.cpp">
+			<Option target="p3_part2"/>
+		</Unit>
+		<Unit filename="C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/ipa.h">
+			<Option target="p3_part2"/>
+		</Unit>
+		<Unit filename="C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/locFunction.cpp">
+			<Option target="p3_part2"/>
+		</Unit>
+		<Unit filename="C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/machine.cpp">
+			<Option target="p3_part2"/>
+		</Unit>
+		<Unit filename="C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/others.cpp">
+			<Option target="p3_part2"/>
+		</Unit>
+		<Unit filename="C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/parkLot.cpp">
+			<Option target="p3_part2"/>
+		</Unit>
+		<Unit filename="C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/shape.cpp">
+			<Option target="p3_part2"/>
+		</Unit>
+		<Unit filename="C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/teleporter.cpp">
+			<Option target="p3_part2"/>
+		</Unit>
+		<Unit filename="C:/Users/86189/Desktop/2021第一学期/ENGR1510J/p3/src/CMakeLists.txt">
+			<Option virtualFolder="CMake Files\"/>
+		</Unit>
+	</Project>
+</CodeBlocks_project_file>

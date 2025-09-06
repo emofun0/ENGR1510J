@@ -1,0 +1,32 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+C:/Users/86189/Desktop/ENGR1510J/h8/car.cpp
+cstdlib
+C:/Users/86189/Desktop/ENGR1510J/h8/cstdlib
+car.h
+C:/Users/86189/Desktop/ENGR1510J/h8/car.h
+
+C:/Users/86189/Desktop/ENGR1510J/h8/car.h
+homework.h
+C:/Users/86189/Desktop/ENGR1510J/h8/homework.h
+
+C:/Users/86189/Desktop/ENGR1510J/h8/ex3.cpp
+GL/glut.h
+-
+car.h
+C:/Users/86189/Desktop/ENGR1510J/h8/car.h
+
+C:/Users/86189/Desktop/ENGR1510J/h8/homework.h
+GL/freeglut.h
+-
+cmath
+-
+iostream
+C:/Users/86189/Desktop/ENGR1510J/h8/iostream
+

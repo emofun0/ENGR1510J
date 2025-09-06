@@ -1,0 +1,19 @@
+MileStone 1:
+I use plot to draw lines and "lights" according to the width of lane input. In order to change the lights from time to time, I use a while loop with pause, and set a variable called "time". "time" changes when time floats and the color of lights is painted according to it.
+
+MileStone 2:
+First I divide the number of cars into 4 integers using the function "split". After that, in "car_position", I draw the cars one by one outside the road. Then, according to another variable "isdriving"(actually share the same use with "time"), I delete and redraw the cars as if they are moving(in "drive").
+
+I add some "if"s to the "drive" so that cars could stop at the cross when it's red light.
+
+To be solved:
+1.car plates
+2.the crash of cars
+3.the possibility that cars ignore traffic light 
+
+MileStone 3:
+All the mandantory parts are done.
+
+Bonus done:
+1.choose difficulty level
+2.various sizes of cars (length, actually).

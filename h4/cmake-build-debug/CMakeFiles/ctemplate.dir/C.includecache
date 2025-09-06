@@ -1,0 +1,36 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+C:/Users/86189/Desktop/ENGR1510J/h4/assignment.h
+stdio.h
+-
+stdlib.h
+-
+
+C:/Users/86189/Desktop/ENGR1510J/h4/ex5.c
+assignment.h
+C:/Users/86189/Desktop/ENGR1510J/h4/assignment.h
+sum.h
+C:/Users/86189/Desktop/ENGR1510J/h4/sum.h
+prod.h
+C:/Users/86189/Desktop/ENGR1510J/h4/prod.h
+quorem.h
+C:/Users/86189/Desktop/ENGR1510J/h4/quorem.h
+exp.h
+C:/Users/86189/Desktop/ENGR1510J/h4/exp.h
+
+C:/Users/86189/Desktop/ENGR1510J/h4/exp.h
+math.h
+-
+
+C:/Users/86189/Desktop/ENGR1510J/h4/prod.h
+
+C:/Users/86189/Desktop/ENGR1510J/h4/quorem.h
+
+C:/Users/86189/Desktop/ENGR1510J/h4/sum.h
+

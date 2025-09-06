@@ -1,0 +1,286 @@
+Stock:
+Heart 4
+Heart King
+Diamond 8
+Heart Queen
+Heart Queen
+Spade Jack
+Club King
+Diamond 2
+Spade 10
+Club 8
+Diamond 4
+Club 10
+Spade Queen
+Diamond 6
+Heart 6
+Club 4
+Spade 5
+Diamond 2
+Club King
+Spade King
+Spade 3
+Heart 3
+Club 4
+Spade King
+Heart 5
+Heart Jack
+Spade 5
+Club 5
+Heart 10
+Heart 7
+Spade 2
+Club 3
+Club 6
+Heart Ace
+Diamond King
+Spade 9
+Diamond 5
+Heart 8
+Diamond Ace
+Spade 10
+Spade 8
+Diamond 10
+Club Ace
+Spade 4
+Diamond 8
+Heart 6
+Diamond 9
+Heart 2
+Spade 8
+Club 7
+Spade Jack
+Club Jack
+Heart King
+Heart 2
+Diamond 6
+Club Queen
+Club 6
+Heart 7
+Club 2
+Club Queen
+Heart 8
+Club Ace
+Club 9
+Diamond 4
+Spade 7
+Heart 3
+Spade 6
+Diamond Jack
+Club 3
+Spade 2
+Spade Ace
+Spade 4
+Club 8
+Spade Ace
+Spade 9
+Heart 5
+Diamond 5
+Club 7
+Diamond 7
+Heart 10
+Spade 3
+Diamond 7
+Club Jack
+Club 2
+Diamond 9
+Club 5
+Club 10
+Diamond Jack
+Spade Queen
+Heart Ace
+Heart 9
+Diamond 3
+Diamond Queen
+Heart 4
+Diamond 10
+Diamond Ace
+Heart Jack
+Diamond King
+Spade 6
+Heart 9
+Spade 7
+Club 9
+Diamond Queen
+Diamond 3
+
+total cards:104
+
+**************** Game Start ***************
+player1: real player
+player2: computer
+player3: computer
+player4: computer
+
+first player: player1
+
+
+player1's card: Spade 3  Spade 5  Spade 10  Spade Queen  Heart Queen  
+player2's card: Spade Jack  Heart 3  Diamond 2  Diamond 6  Club 8  
+player3's card: Heart 6  Diamond 4  Club 4  Club King  Club King  
+player4's card: Spade King  Spade King  Diamond 2  Club 4  Club 10  
+
+round 1 begins...
+
+first card is: Heart 5
+
+player1's turn...
+player1 playes: Spade 5
+
+player2's turn...
+player2 playes: Spade Jack
+
+player3's turn...
+
+player4's turn...
+player4 playes: Spade King
+
+player1's turn...
+player1 playes: Spade 3
+
+player2's turn...
+player2 playes: Heart 3
+
+player3's turn...
+no cards can be played! penalty: 6 cards...
+
+player4's turn...
+no cards can be played! draw one card...
+
+player1's turn...
+player1 playes: Heart Queen
+
+player4's turn...
+no cards can be played! draw one card...
+
+player3's turn...
+player3 playes: Heart 6
+
+player2's turn...
+player2 playes: Diamond 6
+
+player1's turn...
+no cards can be played! draw one card...
+
+player4's turn...
+player4 playes: Diamond 2
+
+player3's turn...
+player3 playes: Spade 2
+
+player2's turn...
+player2 playes: Diamond 2
+
+player1's turn...
+no cards can be played! penalty: 6 cards...
+
+player4's turn...
+no cards can be played! draw one card...
+
+player3's turn...
+player3 playes: Diamond 4
+
+player2's turn...
+no cards can be played! draw one card...
+
+player1's turn...
+player1 playes: Diamond 5
+
+player4's turn...
+no cards can be played! draw one card...
+
+player3's turn...
+player3 playes: Spade 5
+
+player2's turn...
+no cards can be played! draw one card...
+
+player1's turn...
+player1 playes: Spade 9
+
+player4's turn...
+player4 playes: Spade 8
+
+player3's turn...
+no cards can be played! draw one card...
+
+player2's turn...
+player2 playes: Spade 4
+
+player1's turn...
+player1 playes: Spade 10
+
+player4's turn...
+player4 playes: Spade King
+
+player3's turn...
+player3 playes: Club King
+
+player2's turn...
+player2 playes: Club 8
+
+player1's turn...
+player1 playes: Heart 8
+
+player4's turn...
+no cards can be played! draw one card...
+
+player3's turn...
+player3 playes: Heart 7
+
+player2's turn...
+no cards can be played! draw one card...
+
+player1's turn...
+player1 playes: Heart Ace
+
+player4's turn...
+player4 playes: Heart 6
+
+player3's turn...
+player3 playes: Heart 10
+
+player2's turn...
+player2 playes: Diamond 10
+
+player1's turn...
+player1 playes: Spade 10
+
+player4's turn...
+player4 playes: Club 10
+
+player3's turn...
+player3 playes: Club 4
+
+player2's turn...
+no cards can be played! draw one card...
+
+player1's turn...
+no cards can be played! draw one card...
+
+player4's turn...
+player4 playes: Club 3
+
+player3's turn...
+no cards can be played! penalty: 3 cards...
+
+player2's turn...
+no cards can be played! draw one card...
+
+player1's turn...
+no cards can be played! draw one card...
+
+player4's turn...
+player4 playes: Club 4
+
+player3's turn...
+player3 playes: Club 5
+
+player2's turn...
+no cards can be played! draw one card...
+
+player1's turn...
+no cards can be played! draw one card...
+
+player4's turn...
+player4 playe
